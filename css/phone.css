@@ -1,0 +1,201 @@
+/* ==========================
+   MOBILE RESPONSIVE DESIGN
+   ========================== */
+
+/* Navbar */
+
+#navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+#logo img {
+    width: 80px;
+    height: auto;
+}
+
+#navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+#navbar ul li {
+    margin: 5px;
+}
+
+#navbar ul li a {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+/* ==========================
+   HOME SECTION
+   ========================== */
+
+#home {
+    height: 450px;
+    padding: 20px;
+}
+
+#home::before {
+    height: 550px;
+}
+
+#home h1 {
+    font-size: 2rem;
+    line-height: 1.3;
+}
+
+#home p {
+    font-size: 0.95rem;
+    padding: 0 10px;
+    line-height: 1.6;
+}
+
+/* ==========================
+   BUTTON
+   ========================== */
+
+.btn {
+    font-size: 0.9rem;
+    padding: 10px 20px;
+    margin-top: 15px;
+}
+
+/* ==========================
+   SERVICES SECTION
+   ========================== */
+
+#services {
+    flex-direction: column;
+    align-items: center;
+}
+
+#services .box {
+    width: 90%;
+    margin: 15px 0;
+    padding: 20px;
+}
+
+#services .box img {
+    width: 120px;
+    height: auto;
+}
+
+#services .box p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* ==========================
+   CLIENT SECTION
+   ========================== */
+
+#clients {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#clients img {
+    width: 80px;
+    height: auto;
+    padding: 10px;
+}
+
+/* ==========================
+   CONTACT SECTION
+   ========================== */
+
+#contact-box {
+    width: 100%;
+}
+
+#contact-box form {
+    width: 95%;
+}
+
+#contact-box label {
+    font-size: 1rem;
+}
+
+#contact-box input,
+#contact-box textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 0.95rem;
+}
+
+#contact-box textarea {
+    min-height: 120px;
+}
+
+/* ==========================
+   FOOTER
+   ========================== */
+
+footer {
+    padding: 15px;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+/* ==========================
+   UTILITY CLASSES
+   ========================== */
+
+.h-primary {
+    font-size: 2rem;
+    text-align: center;
+    line-height: 1.3;
+}
+
+.h-secondary {
+    font-size: 1.4rem;
+}
+
+.center {
+    text-align: center;
+}
+
+/* ==========================
+   EXTRA SMALL DEVICES
+   ========================== */
+
+@media (max-width: 480px) {
+
+    #home {
+        height: 500px;
+    }
+
+    #home h1 {
+        font-size: 1.7rem;
+    }
+
+    #home p {
+        font-size: 0.85rem;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 220px;
+    }
+
+    #services .box {
+        width: 95%;
+    }
+
+    #clients img {
+        width: 65px;
+    }
+
+    .h-primary {
+        font-size: 1.7rem;
+    }
+
+    .h-secondary {
+        font-size: 1.2rem;
+    }
+}
